@@ -1,0 +1,1 @@
+`diff -r --exclude=.svn dir1 dir2`
